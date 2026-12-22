@@ -1,7 +1,7 @@
 {
   "name": "lineup-private",
   "displayName": "LineUp Private",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Run your LineUp studio from Claude: book, move and cancel appointments, take walk-ins, get a morning overview and set up a new studio. Every change is shown to you first.",
   "author": {
     "name": "LineUp",

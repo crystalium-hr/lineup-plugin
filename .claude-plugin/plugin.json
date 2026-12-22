@@ -1,0 +1,20 @@
+{
+  "name": "lineup-private",
+  "displayName": "LineUp Private",
+  "version": "1.0.0",
+  "description": "Run your LineUp studio from Claude: book, move and cancel appointments, take walk-ins, get a morning overview and set up a new studio. Every change is shown to you first.",
+  "author": {
+    "name": "LineUp",
+    "email": "support@lineup.direct",
+    "url": "https://lineup.direct"
+  },
+  "homepage": "https://lineup.direct/ai-connectors",
+  "repository": "https://github.com/crystalium-hr/lineup-plugin",
+  "license": "MIT",
+  "keywords": ["appointments", "booking", "salon", "massage", "spa", "scheduling"],
+  "icon": "./logo.png",
+  "documentationUrl": "https://lineup.direct/ai-connectors",
+  "supportUrl": "https://lineup.direct/ai-connectors",
+  "privacyPolicyUrl": "https://lineup.direct/privacy#ai-assistants",
+  "termsOfServiceUrl": "https://lineup.direct/terms"
+}

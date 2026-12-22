@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "lineup-private": {
+      "type": "http",
+      "url": "https://api.lineup.direct/api/mcp/private"
+    }
+  }
+}

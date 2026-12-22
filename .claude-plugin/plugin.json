@@ -12,7 +12,7 @@
   "repository": "https://github.com/crystalium-hr/lineup-plugin",
   "license": "MIT",
   "keywords": ["appointments", "booking", "salon", "massage", "spa", "scheduling"],
-  "icon": "./logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://lineup.direct/ai-connectors",
   "supportUrl": "https://lineup.direct/ai-connectors",
   "privacyPolicyUrl": "https://lineup.direct/privacy#ai-assistants",
